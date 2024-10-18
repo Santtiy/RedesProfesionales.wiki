@@ -35,7 +35,7 @@ Autor:
 * Creacion de la Wiki
 ### - Julio Bolaños Benavides
 Autor: 
- * Levantamiento de Requerimientos:
+* Levantamiento de Requerimientos:
   * RQMF21: Implementar un sistema de conexiones que permita a los usuarios enviar solicitudes de conexión.
   * RQMF22: Implementar un sistema de conexiones que permita a los usuarios recibir solicitudes de conexión.
   * RQMF28: Permitir a los usuarios crear actualizaciones de estado.
