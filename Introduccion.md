@@ -34,7 +34,6 @@ Aqui
 
 ***
 ## Requerimientos Funcionales
-***
 
 ### Registro y Autenticación de Usuario:
 * RQMF1: Los usuarios deben poder registrarse utilizando su dirección de correo electrónico y número de teléfono 
@@ -111,5 +110,23 @@ Aqui
 * RQMF64: Integrar la plataforma con servicios de terceros para importación de certificaciones profesionales. 
 * RQMF65: Implementar opciones para compartir perfiles. 
 * RQMF66: Implementar opciones para compartir contenido de otras redes sociales. 
+
+***
+
+
+ ## Requerimientos no Funcionales
+* RQMNF01: El sistema debe ser escalable para manejar un número creciente de usuarios. 
+* RQMNF02:El sistema debe ser escalable para manejar un número creciente datos. 
+* RQMNF03:Debe incluir mecanismos para la protección de datos. 
+* RQMNF04:Debe incluir mecanismos para la seguridad de la información personal.  
+* RQMNF05:Diseñar una interfaz de usuario amigable. 
+* RQMNF06:Diseñar una interfaz de usuario adaptable a dispositivos móviles.  
+* RQMNF06:Diseñar una interfaz de usuario adaptable a dispositivos de escritorio. 
+* RQMNF08:El sistema debe ser capaz de usar filtros de acuerdo con las necesidades del usuario.
+* RQMNF07:El sistema debe tener un soporte tecnico.
+* RQMNF08:El sistema se actualizara de manera constante
+
+
+ 
 
  
