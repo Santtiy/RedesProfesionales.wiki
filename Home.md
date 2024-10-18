@@ -64,7 +64,7 @@ Autor:
   * HU56: Notificaciones en tiempo real sobre nuevas solicitudes de conexión.
 ### - Juan José Enriquez
 Autor: 
-  * Levantamiento de Requerimientos:
+* Levantamiento de Requerimientos:
   * RQMF59: Permitir a los usuarios ajustar la privacidad de su perfil.
   * RQMF61: Los usuarios deben poder gestionar sus configuraciones de cuenta.
   * RQMF63: Integrar la plataforma con servicios de terceros para importación de datos de portafolios de trabajo.
