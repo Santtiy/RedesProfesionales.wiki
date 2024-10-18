@@ -4,8 +4,8 @@
 * 1.2.Convenciones del Documento
 * 1.3.Audiencia destinada y usgerencia de lectura
 * 1.4.Requisitos del sistema
-   * Requerimientos Funcionales
-   * Requerimientos no Funcionales
+   * 1.4.1.Requerimientos Funcionales
+   * 1.4.2.Requerimientos no Funcionales
 ## 2. Descripcion
 * 2.1.Perspectiva del Producto
 * 2.2.Funciones del Producto
