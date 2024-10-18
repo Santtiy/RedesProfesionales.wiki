@@ -15,3 +15,5 @@ La plataforma JoeScope se podria conciderar como una herramienta digital avanzad
 * Búsqueda de Empleo: Funcionan como un puente entre quienes buscan empleo y las empresas que buscan talento. Utilizan algoritmos para emparejar de manera efectiva las habilidades de los candidatos con las necesidades de los empleadores, haciendo que el proceso de encontrar trabajo sea más eficiente.
 
 * Colaboración y Conocimiento Compartido: Fomentan la colaboración entre profesionales de diferentes áreas y lugares, permitiendo participar en proyectos conjuntos, discusiones y grupos de interés que enriquecen el intercambio de ideas y promueven la innovación.
+
+***
