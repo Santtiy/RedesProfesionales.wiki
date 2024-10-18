@@ -2,7 +2,7 @@
 Universidad Cooperativa de colombia area de Ingenieria de Software segundo semestre  
 Integrantes:
 * Santiago Bustos Lopez 
-* Julio Esteban Bolaños Benavides
+* Julio Bolaños Benavides
 * Khaled Santiago Benavides 
 * Juan Jose Enriquez 
 # Descripcion
