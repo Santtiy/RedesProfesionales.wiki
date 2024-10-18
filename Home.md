@@ -22,4 +22,4 @@
 
 ## Descripción
 
-JobScope es un sistema de redes profesionales diseñado para conectar a los usuarios registrados con empresas. A su vez, las empresas pueden ofrecer ofertas de empleo de manera digital, promoviendo así oportunidades laborales.
+JobScope es una plataforma de redes profesionales que conecta a usuarios registrados con empresas en diversas industrias. Permite a los usuarios crear perfiles profesionales destacados y acceder a ofertas de empleo digitales, fomentando así oportunidades laborales. La plataforma facilita la interacción entre profesionales, el aprendizaje continuo y el intercambio de contenido relevante, convirtiéndose en una herramienta esencial para avanzar en carreras y encontrar talento calificado.
