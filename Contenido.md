@@ -14,8 +14,8 @@
 * 2.5.Restricciones de Diseño e Implementacion
 * 2.6.Documentacion de Usuario
 * 2.7.Supuesto y Dependencia
-     * Supuesto
-     * Dependencia
+     * 2.7.1.Supuesto
+     * 2.7.2.Dependencia
 ## 3.Requisitos de Interfaz Externa 
 * 3.1.Interfaces de Usuario
 * 3.2.Interfaces de Hardware
