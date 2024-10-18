@@ -1,9 +1,17 @@
+<div align="center">
+
 # Programa JobScope
-![Imagen de WhatsApp 2024-10-16 a las 23 17 14_aa80aae9](https://github.com/user-attachments/assets/aabbd0f4-91d7-4616-a029-ad4b0fbf7365)
+
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/aabbd0f4-91d7-4616-a029-ad4b0fbf7365" alt="Imagen de JobScope" style="max-width: 100%; height: auto;">
+</div>
 
 
 **Universidad Cooperativa de Colombia**  
 Área de Ingeniería de Software, Segundo Semestre
+
+</div>
 
 ## Integrantes
 
