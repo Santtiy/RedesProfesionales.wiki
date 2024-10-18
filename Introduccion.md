@@ -33,6 +33,9 @@ Aqui
 ## 1.4.Requrimientos del Sistema
 
 ***
+## Requerimientos Funcionales
+***
+
 ### Registro y Autenticación de Usuario:
 * RQMF1: Los usuarios deben poder registrarse utilizando su dirección de correo electrónico y número de teléfono 
 * RQMF2: Los usuarios deben poder registrarse utilizando sus cuentas de redes sociales (opcional). 
@@ -56,3 +59,57 @@ Aqui
 * RQMF19: Los usuarios deben poder crear una breve descripción acerca del perfil. 
 * RQMF20: Los usuarios deben tener la opción de poder eliminar el perfil. 
 ### Conexiones y Red de Contactos: 
+* RQMF21: Implementar un sistema de conexiones que permita a los usuarios enviar solicitudes de conexión. 
+* RQMF22: Implementar un sistema de conexiones que permita a los usuarios recibir solicitudes de conexión. 
+* RQMF23: Implementar un sistema de conexiones que permita a los usuarios aceptar solicitudes de conexión 
+* RQMF24: Implementar un sistema de conexiones que permita a los usuarios denegar solicitudes de conexión 
+* RQMF25: Implementar un sistema de conexiones que permita a los usuarios eliminar solicitudes de conexión 
+* RQMF26: Los usuarios deben poder gestionar sus conexiones de sus contactos en un feed (Feed: Un feed es una fuente de información que se actualiza constantemente y se muestra en orden cronológico inverso) de noticias. 
+* RQMF27: Los usuarios deben poder ver las actualizaciones de sus contactos en un feed de noticias. 
+### Publicaciones y Contenido: 
+* RQMF28: Permitir a los usuarios crear actualizaciones de estado. 
+* RQMF29: Permitir a los usuarios crear artículos. 
+* RQMF30: Permitir a los usuarios editar sus artículos. 
+* RQMF31: Permitir a los usuarios eliminar sus artículos.  
+* RQMF32: Permitir a los usuarios compartir contenido multimedia (imágenes). 
+* RQMF33: Permitir a los usuarios compartir contenido multimedia (videos). 
+* RQMF34: Permitir a los usuarios compartir contenido multimedia (documentos). 
+* RQMF35: Permitir al usuario eliminar contenido multimedia que hayan compartido (imágenes, videos, documentos) 
+* RQMF36: Permitir a los usuarios publicar actualizaciones de estado. 
+* RQMF37: Permitir a los usuarios publicar artículos. 
+* RQMF38: Permitir a los usuarios editar artículos 
+* RQMF39: Permitir a los usuarios eliminar artículos 
+* RQMF40: Implementar una funcionalidad de “me gusta”. 
+* RQMF41: Implementar una funcionalidad de “no me gusta”. 
+* RQMF42: Implementar una funcionalidad de comentar en publicaciones. 
+### Búsqueda y Exploración de Perfiles: 
+* RQMF43: Implementar un motor de búsqueda para que los usuarios puedan buscar perfiles. 
+* RQMF44: Implementar un motor de búsqueda para que los usuarios puedan buscar empresas. 
+* RQMF45: Implementar un motor de búsqueda para que los usuarios puedan buscar ofertas de empleo. 
+* RQMF46: Los resultados de búsqueda deben ser filtrables por ubicación. 
+* RQMF47: Los resultados de búsqueda deben ser filtrables por industria. 
+* RQMF48: Los resultados de búsqueda deben ser filtrables por nivel de experiencia.
+### Ofertas de Empleo: 
+* RQMF49: Permitir a las empresas publicar ofertas de empleo. 
+* RQMF50: Permitir a las empresas editar ofertas de empleo. 
+* RQMF51: Permitir a las empresas eliminar ofertas de empleo.  
+* RQMF52: Permitir a los usuarios postularse a estas ofertas. 
+* RQMF53: Implementar una sección para que los usuarios puedan ver sus postulaciones. 
+* RQMF54: Implementar una sección para que los usuarios puedan gestionar sus postulaciones.  
+### Mensajería y Notificaciones: 
+* RQMF55: Implementar un sistema de mensajería para que los usuarios puedan comunicarse directamente con sus conexiones. 
+* RQMF56: Notificaciones en tiempo real sobre nuevas solicitudes de conexión. 
+* RQMF57: Notificaciones en tiempo real sobre nuevas solicitudes de mensajes. 
+* RQMF58: Notificaciones en tiempo real sobre nuevas actualizaciones relevantes. 
+### Privacidad y Configuración de la Cuenta: 
+* RQMF59: Permitir a los usuarios ajustar la privacidad de su perfil.  
+* RQMF60: Decidir quién puede ver la información del usuario.  
+* RQMF61: Los usuarios deben poder gestionar sus configuraciones de cuenta. 
+* RQMF62: Los usuarios deben poder gestionar sus configuraciones de notificaciones.  
+### Integración con Otras Plataformas: 
+* RQMF63: Integrar la plataforma con servicios de terceros para importación de datos de portafolios de trabajo.  
+* RQMF64: Integrar la plataforma con servicios de terceros para importación de certificaciones profesionales. 
+* RQMF65: Implementar opciones para compartir perfiles. 
+* RQMF66: Implementar opciones para compartir contenido de otras redes sociales. 
+
+ 
