@@ -1,8 +1,5 @@
 # Programa JobScope
 
-![image](https://github.com/user-attachments/assets/2e118e60-ad99-470e-9d86-0f9b0d11290a)
-
-
 **Universidad Cooperativa de Colombia**  
 Área de Ingeniería de Software, Segundo Semestre
 
