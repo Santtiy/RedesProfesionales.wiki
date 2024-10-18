@@ -1,11 +1,18 @@
 # Programa JobScope
-Universidad Cooperativa de colombia area de Ingenieria de Software segundo semestre  
-Integrantes:
-* Santiago Bustos Lopez 
-* Julio Bolaños Benavides
-* Khaled Santiago Benavides 
-* Juan Jose Enriquez 
-# Descripcion
-JobScope es un sistema de redes profesionales para conectar a los ususarios que se registren con empresas, y a la ves las empresas ofrecer ofertas de empleo de manera digital, ayudando a promober la oportunidad laboral
-## Logo de el sistema 
-![Imagen de WhatsApp 2024-10-16 a las 23 17 14_321b8072](https://github.com/user-attachments/assets/366d1dce-d0c0-44f3-8132-01de7633dcab)
+
+![image](https://github.com/user-attachments/assets/2e118e60-ad99-470e-9d86-0f9b0d11290a)
+
+
+**Universidad Cooperativa de Colombia**  
+Área de Ingeniería de Software, Segundo Semestre
+
+## Integrantes
+
+- Santiago Bustos López
+- Julio Bolaños Benavides
+- Khaled Santiago Benavides
+- Juan José Enriquez
+
+## Descripción
+
+JobScope es un sistema de redes profesionales diseñado para conectar a los usuarios registrados con empresas. A su vez, las empresas pueden ofrecer ofertas de empleo de manera digital, promoviendo así oportunidades laborales.
