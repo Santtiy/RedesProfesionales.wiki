@@ -125,6 +125,13 @@ Aqui
 * RQMNF08:El sistema debe ser capaz de usar filtros de acuerdo con las necesidades del usuario.
 * RQMNF07:El sistema debe tener un soporte tecnico.
 * RQMNF08:El sistema se actualizara de manera constante
+* RQMNF09:Validar si las cuentas de redes enlazadas existen 
+* RQMNF10:Validar si el numero registrado por el usuario ya esta registrado en la plataforma
+* RQMNF11:Validar si el correo enlazado pertenece al usuario atraves de un correo electronico
+* RQMNf12:Validar si el numero enlazado pertenece al usuario
+
+***
+
 
 
  
