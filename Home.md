@@ -12,6 +12,12 @@
 Área de Ingeniería de Software, Segundo Semestre
 
 </div>
+***
+
+## Descripción
+
+JobScope es una plataforma de redes profesionales que conecta a usuarios registrados con empresas en diversas industrias. Permite a los usuarios crear perfiles profesionales destacados y acceder a ofertas de empleo digitales, fomentando así oportunidades laborales. La plataforma facilita la interacción entre profesionales, el aprendizaje continuo y el intercambio de contenido relevante, convirtiéndose en una herramienta esencial para avanzar en carreras y encontrar talento calificado.
+***
 
 ## Integrantes
 
@@ -47,7 +53,7 @@ Autor:
   * HU28: Permitir a los usuarios crear actualizaciones de estado.
   * HU29: Permitir a los usuarios crear artículos.
   * HU42: Implementar una funcionalidad de comentar en publicaciones.
-Creacion de la Wiki
+* Creacion de la Wiki
 ### - Khaled Santiago Benavides
 Autor: 
 * Levantamiento de Requerimientos:
@@ -76,6 +82,4 @@ Autor:
   * HU63: Integrar la plataforma con servicios de terceros para importación de datos de portafolios de trabajo.
   * HU65: Implementar opciones para compartir perfiles.
   * HU66: Implementar opciones para compartir contenido de otras redes sociales.
-## Descripción
 
-JobScope es una plataforma de redes profesionales que conecta a usuarios registrados con empresas en diversas industrias. Permite a los usuarios crear perfiles profesionales destacados y acceder a ofertas de empleo digitales, fomentando así oportunidades laborales. La plataforma facilita la interacción entre profesionales, el aprendizaje continuo y el intercambio de contenido relevante, convirtiéndose en una herramienta esencial para avanzar en carreras y encontrar talento calificado.
