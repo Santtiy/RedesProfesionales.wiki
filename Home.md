@@ -1,6 +1,7 @@
 <div align="center">
 
 # Programa JobScope
+## Version 1.0
 
 
 <div align="center">
