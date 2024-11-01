@@ -25,7 +25,7 @@ JobScope es una plataforma de redes profesionales que conecta a usuarios registr
 ### - Santiago Bustos López
 
 ### - Julio Bolaños Benavides
-* Creacion de la Wiki
+
 ### - Khaled Santiago Benavides
 
 ### - Juan José Enriquez
