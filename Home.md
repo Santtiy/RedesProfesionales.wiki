@@ -24,10 +24,10 @@ JobScope es una plataforma de redes profesionales que conecta a usuarios registr
 
 ### - [Santiago Bustos López](mailto::santiago.bustos@campusucc.edu.co)
 
-### - [Julio Bolaños Benavides]()
+### - [Julio Bolaños Benavides](mailto::julio.bolaños@campusucc.edu.co)
 
-### - [Khaled Santiago Benavides]()
+### - [Khaled Santiago Benavides](mailto::khales.obando@campusucc.edu.co)
 
-### - [Juan José Enriquez]()
+### - [Juan José Enriquez](mailto::juan.enriquez@campusucc.edu.co)
 
 
