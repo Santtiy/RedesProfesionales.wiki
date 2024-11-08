@@ -22,12 +22,12 @@ JobScope es una plataforma de redes profesionales que conecta a usuarios registr
 
 ## Integrantes
 
-### - Santiago Bustos López
+### - [Santiago Bustos López](santiago.bustos@campusucc.edu.co)
 
-### - Julio Bolaños Benavides
+### - [Julio Bolaños Benavides]()
 
-### - Khaled Santiago Benavides
+### - [Khaled Santiago Benavides]()
 
-### - Juan José Enriquez
+### - [Juan José Enriquez]()
 
 
